@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Weather</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+    <!-- CLOUDS -->
+
+<div class="clouds clouds-back">
+
+    <img src=
+    "https://cdn-icons-png.flaticon.com/512/414/414927.png"
+    class="cloud cloud1">
+
+    <img src=
+    "https://cdn-icons-png.flaticon.com/512/414/414825.png"
+    class="cloud cloud2">
+
+</div>
+
+<div class="clouds clouds-middle">
+
+    <img src=
+    "https://cdn-icons-png.flaticon.com/512/414/414927.png"
+    class="cloud cloud3">
+
+    <img src=
+    "https://cdn-icons-png.flaticon.com/512/414/414825.png"
+    class="cloud cloud4">
+
+</div>
+
+    <nav>
+
+        <div class="logo">
+            WeatherVerse
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="weather.html">Weather</a></li>
+
+            <li><a href="forecast.html">Forecast</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <section class="weather-layout">
+
+    <!-- LEFT -->
+
+    <div class="weather-card">
+
+        <h1>Live Weather</h1>
+
+        <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter city name">
+
+        <button id="searchBtn">
+
+            Search
+
+        </button>
+
+        <div class="weather-info">
+
+            <h2 id="cityName">
+                City Name
+            </h2>
+
+            <p id="temp">
+                Temperature: --
+            </p>
+
+            <p id="condition">
+                Condition: --
+            </p>
+
+            <p id="humidity">
+                Humidity: --
+            </p>
+
+            <p id="wind">
+                Wind Speed: --
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="hourly-wrapper">
+
+        <h2 class="hourly-title">
+            Hourly Forecast
+        </h2>
+
+        <div class="hourly-container"
+        id="hourlyContainer">
+
+        </div>
+
+    </div>
+
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
